@@ -62,11 +62,11 @@ python3 tools/verify.py --log dump.txt --key-hex $(python3 -c "import sys; sys.p
 
 | Item | Status |
 |---|---|
-| Hash chain, HMAC, ratchet, verifier | ✅ unit-tested on host (16 tests) |
-| Plausibility rules | ✅ unit-tested + synthetic experiments (host) |
-| Full firmware run in Wokwi | ✅ imported and run in Wokwi ([project](https://wokwi.com/projects/480885243109700609)): circuit renders, Wi-Fi/NTP sync, events sealed and logged (e.g. `GAS_ALARM`). The ATTACK/AUDIT button flow is still to be re-checked by the author |
-| ESP32 hardware | ❌ never run on real hardware |
-| Log rotation, flash-wear management, secure key storage | ❌ not implemented (see limits) |
+| Hash chain, HMAC, ratchet, verifier |  unit-tested on host (16 tests) |
+| Plausibility rules |  unit-tested + synthetic experiments (host) |
+| Full firmware run in Wokwi | imported and run in Wokwi ([project](https://wokwi.com/projects/480885243109700609)): circuit renders, Wi-Fi/NTP sync, events sealed and logged (e.g. `GAS_ALARM`). The ATTACK/AUDIT button flow is still to be re-checked by the author |
+| ESP32 hardware |  never run on real hardware |
+| Log rotation, flash-wear management, secure key storage |  not implemented (see limits) |
 
 ## Limits (read before trusting it)
 * HMAC key lives on the device (`cairn.state` holds the *current* ratcheted key). Real deployments need flash encryption / secure element.
