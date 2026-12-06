@@ -1,3 +1,17 @@
+# CAIRN
+
+ESP32 prototype for tamper-evident sensor event logs, external anchors and offline verification.
+
+## Portfolio overview
+
+**Problem.** CAIRN explores how to detect changes to sensor event logs on a constrained device.
+
+**Implementation.** MicroPython firmware checks sensor readings before writing an authenticated hash chain. The host-side verifier checks exported logs using an external anchor.
+
+**Evidence and scope.** Evidence includes host tests, synthetic-log experiments and a Wokwi simulation. Tail truncation requires an external anchor to detect, and secure key storage is outside the prototype scope.
+
+---
+
 # CAIRN — a tamper-evident black box for home-security events (MicroPython · ESP32 · Wokwi)
 
 > *A cairn is a stack of stones that marks a path: each stone rests on the previous one. CAIRN does the same with sensor events.*
