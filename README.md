@@ -78,4 +78,4 @@ python3 tools/verify.py --log dump.txt --key-hex $(python3 -c "import sys; sys.p
 Hash-chained and MAC-sealed logs are well known (Schneier & Kelsey 1999; EmLog; Merkle-tree IoT pipelines; many libraries). CAIRN is an **adaptation and combination** for MicroPython/ESP32 with a plausibility gate in front of the log and a fully simulated, reproducible demo. No MicroPython-specific equivalent was found in a limited search (see [docs/RELATED_WORK.md](docs/RELATED_WORK.md)); that is absence of evidence, not proof of novelty.
 
 ## License
-MIT — see [LICENSE](LICENSE). Author: Amal Karaoud.
+All Rights Reserved — see [LICENSE](LICENSE). Prior written authorization is required for reuse of original work owned by Amal Karaoud. Third-party rights and previously granted licenses remain unaffected.
