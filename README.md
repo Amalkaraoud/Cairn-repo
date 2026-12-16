@@ -1,6 +1,12 @@
+<div align="center">
+
 # CAIRN
 
 ESP32 prototype for tamper-evident sensor event logs, external anchors and offline verification.
+
+[![Interactive demo](https://img.shields.io/badge/_Interactive_demo-GitHub_Pages-334155)](https://amalkaraoud.github.io/Cairn-repo/) [![Open the live simulation on Wokwi](https://img.shields.io/badge/_Run_it_on-Wokwi-334155)](https://wokwi.com/projects/480885243109700609)
+
+</div>
 
 ## Portfolio overview
 
@@ -12,7 +18,7 @@ ESP32 prototype for tamper-evident sensor event logs, external anchors and offli
 
 ---
 
-# CAIRN — a tamper-evident black box for home-security events (MicroPython · ESP32 · Wokwi)
+## CAIRN — a tamper-evident black box for home-security events (MicroPython · ESP32 · Wokwi)
 
 > *A cairn is a stack of stones that marks a path: each stone rests on the previous one. CAIRN does the same with sensor events.*
 
@@ -25,8 +31,6 @@ ESP32 prototype for tamper-evident sensor event logs, external anchors and offli
 4. ships an **offline verifier** that localises the first altered record.
 
 Everything runs in the [Wokwi](https://wokwi.com) ESP32 simulator — no hardware needed.
-
-[![Interactive demo](https://img.shields.io/badge/_Interactive_demo-GitHub_Pages-f0a73a?style=for-the-badge)](https://amalkaraoud.github.io/Cairn-repo/) [![Open the live simulation on Wokwi](https://img.shields.io/badge/_Run_it_on-Wokwi-1f6feb?style=for-the-badge)](https://wokwi.com/projects/480885243109700609)
 
 **Interactive web demo (real SHA-256/HMAC chain, attacks, audit):** [https://amalkaraoud.github.io/Cairn-repo/](https://amalkaraoud.github.io/Cairn-repo/)  
 **Live simulation (working project, circuit + firmware preloaded):** [https://wokwi.com/projects/480885243109700609](https://wokwi.com/projects/480885243109700609)
